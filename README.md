@@ -1,9 +1,9 @@
-# ui-internship-task2
+
 Converted wireframes into a high-fidelity UI design with colors, typography, and interactive elements for a travel booking app using Figma.
-# UI/UX Design Project – CodeAlpha Internship
+# UI/UX Design journey
 
 ## 📌 Project Overview
-This project is part of my UI/UX internship at CodeAlpha. It includes both low-fidelity wireframes and high-fidelity UI designs for a Travel Booking Application, focusing on creating a clean, user-friendly, and visually appealing interface.
+This project is part of my UI/UX journey. It includes both low-fidelity wireframe and high-fidelity UI designs for a Travel Booking Application, focusing on creating a clean, user-friendly, and visually appealing interface.
 
 ## 🎯 Tasks Completed
 - Task 1: Wireframing & Low-Fidelity Design ✅ Completed  
